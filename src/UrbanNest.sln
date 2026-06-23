@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrbanNest.API", "UrbanNest.API\UrbanNest.API.csproj", "{835785D7-F521-46BF-8381-95421EAA9F3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrbanNest.Domain", "UrbanNest.Domain\UrbanNest.Domain.csproj", "{6C47CF89-EDEB-419D-B157-8ED9D4278FD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrbanNest.Application", "UrbanNest.Application\UrbanNest.Application.csproj", "{02D43A41-73D6-462B-ADF4-525A5A3E2C24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrbanNest.Infrastructure", "UrbanNest.Infrastructure\UrbanNest.Infrastructure.csproj", "{0263261C-2F85-40EE-A33C-88A21F0BE0C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{835785D7-F521-46BF-8381-95421EAA9F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{835785D7-F521-46BF-8381-95421EAA9F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{835785D7-F521-46BF-8381-95421EAA9F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{835785D7-F521-46BF-8381-95421EAA9F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C47CF89-EDEB-419D-B157-8ED9D4278FD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C47CF89-EDEB-419D-B157-8ED9D4278FD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C47CF89-EDEB-419D-B157-8ED9D4278FD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C47CF89-EDEB-419D-B157-8ED9D4278FD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02D43A41-73D6-462B-ADF4-525A5A3E2C24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02D43A41-73D6-462B-ADF4-525A5A3E2C24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02D43A41-73D6-462B-ADF4-525A5A3E2C24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02D43A41-73D6-462B-ADF4-525A5A3E2C24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0263261C-2F85-40EE-A33C-88A21F0BE0C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0263261C-2F85-40EE-A33C-88A21F0BE0C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0263261C-2F85-40EE-A33C-88A21F0BE0C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0263261C-2F85-40EE-A33C-88A21F0BE0C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-stone-50 text-ink-900 font-sans; }
+  input, select, textarea { @apply text-ink-900 bg-white; }
+}
+
+@layer components {
+  .btn-primary   { @apply bg-pine-500 text-white px-5 py-2.5 rounded-full font-semibold hover:bg-pine-600 active:bg-pine-700 transition-colors cursor-pointer shadow-sm; }
+  .btn-secondary { @apply border border-pine-500/25 text-pine-700 bg-white px-5 py-2.5 rounded-full font-semibold hover:bg-pine-50 transition-colors cursor-pointer; }
+  .btn-gold      { @apply bg-gold-500 text-ink-900 px-5 py-2.5 rounded-full font-semibold hover:bg-gold-600 transition-colors cursor-pointer; }
+  .card          { @apply bg-white rounded-2xl shadow-[0_2px_14px_rgba(27,36,32,0.07)] border border-stone-200 overflow-hidden; }
+  .card-nest     { @apply rounded-tl-nest rounded-br-nest rounded-tr-lg rounded-bl-lg; }
+  .input         { @apply w-full border border-stone-200 rounded-xl px-3.5 py-2.5 text-ink-900 bg-white placeholder-ink-700/40 focus:outline-none focus:ring-2 focus:ring-gold-300 focus:border-gold-500 transition-shadow; }
+  .badge-pine    { @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-pine-50 text-pine-700; }
+  .badge-gold    { @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-100 text-gold-700; }
+}
